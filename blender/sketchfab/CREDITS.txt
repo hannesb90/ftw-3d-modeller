@@ -1,0 +1,5 @@
+"Tesla 2018 Model 3" av Ameer Studio (sketchfab.com/uchiha.321abc)
+https://sketchfab.com/3d-models/tesla-2018-model-3-5ef9b845aaf44203b6d04e2c677e444f
+Licens: CC BY 4.0, http://creativecommons.org/licenses/by/4.0/
+Ändrat: inredningen borttagen, förenklad till cirka 18 000 trianglar, lacken omfärgad, skuggning inbakad.
+Formen är Teslas design: använd bara i prototypen.
